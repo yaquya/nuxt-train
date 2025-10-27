@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "./tailwindConfigs/tailwindComponents.css";
+@import "./tailwindConfigs/tailwindBase.css";
+@import "./tailwindConfigs/tailwindTheme.css";
+@import "./tailwindConfigs/tailwindContainer.css";
+html {
+  scroll-behavior: smooth;
+}
+
+.lock {
+  overflow: hidden;
+}

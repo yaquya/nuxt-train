@@ -1,0 +1,12 @@
+@layer base {
+  @font-face {
+    font-display: fallback;
+    font-family: "Guidy";
+    src: url("../fonts/OTF/Guidy.otf");
+  }
+  @font-face {
+    font-display: fallback;
+    font-family: "Guidy";
+    src: url("../fonts/TTF/Guidy.ttf");
+  }
+}
